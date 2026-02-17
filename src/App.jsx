@@ -103,8 +103,8 @@ function App() {
             <div className="mt-6 bg-white p-6 rounded-lg shadow-md">
               <h2 className="text-2xl text-green-900">Our Team</h2>
               <div className="mt-4 text-lg">
-                <p><strong>Vijay Ahirwar</strong> (B.Tech CSE 2024-28) - Developer & Technical Lead</p>
-                <p><strong>Piyush Raj</strong> (B.Tech CSE 2024-28) - Idea & Project Manager</p>
+                <p><strong>Siddharth Pal</strong> (B.Tech CSE 2024-28) - Developer & Technical Lead</p>
+                <p><strong>Abhishek Nagar</strong> (B.Tech CSE 2024-28) - Idea & Project Manager</p>
               </div>
             </div>
           } />
